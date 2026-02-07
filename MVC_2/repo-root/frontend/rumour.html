@@ -1,0 +1,49 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Rumour Detail</title>
+</head>
+<body>
+  <a href="index.html">← back</a>
+
+  <h1 id="title">Rumour</h1>
+  <div id="meta"></div>
+  <div id="msg" style="margin:10px 0;"></div>
+
+  <hr>
+
+  <h2>Report this rumour</h2>
+  <form id="reportForm">
+    <label>Reporter:</label>
+    <select id="reporterSelect"></select>
+
+    <label>Type:</label>
+    <select id="reportTypeSelect">
+      <option value="DISTORT">บิดเบือน</option>
+      <option value="INCITE">ปลุกปั่น</option>
+      <option value="FALSE_INFO">ข้อมูลเท็จ</option>
+    </select>
+
+    <button type="submit">Submit report</button>
+  </form>
+
+  <hr>
+
+  <h2>Verify (checker only)</h2>
+  <form id="verifyForm">
+    <label>Checker:</label>
+    <select id="checkerSelect"></select>
+
+    <label>Result:</label>
+    <select id="verifyResultSelect">
+      <option value="TRUE">ข้อมูลจริง</option>
+      <option value="FALSE">ข้อมูลเท็จ</option>
+    </select>
+
+    <button type="submit">Verify</button>
+  </form>
+
+  <script src="assets/js/rumour.js"></script>
+</body>
+</html>

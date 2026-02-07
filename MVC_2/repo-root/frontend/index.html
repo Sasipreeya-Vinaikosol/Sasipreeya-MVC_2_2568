@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Rumour Tracking - รายการข่าวลือ</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <nav>
+    <a href="index.html">หน้ารวมข่าวลือ</a>
+    <a href="summary.html">หน้าสรุปผล</a>
+  </nav>
+
+  <h1>หน้ารวมข่าวลือ</h1>
+  <div id="msg"></div>
+
+  <table>
+    <thead>
+      <tr>
+        <th>รหัส</th>
+        <th>หัวข้อ</th>
+        <th>แหล่งที่มา</th>
+        <th>credibility</th>
+        <th>จำนวนรายงาน</th>
+        <th>สถานะ</th>
+      </tr>
+    </thead>
+    <tbody id="rumoursBody"></tbody>
+  </table>
+
+  <script src="assets/js/api.js"></script>
+  <script src="assets/js/index.js"></script>
+</body>
+</html>

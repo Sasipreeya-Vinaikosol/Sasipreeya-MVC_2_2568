@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Rumour Tracking - สรุปผล</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <nav>
+    <a href="index.html">หน้ารวมข่าวลือ</a>
+    <a href="summary.html">หน้าสรุปผล</a>
+  </nav>
+
+  <h1>หน้าสรุปผล</h1>
+  <div id="msg"></div>
+
+  <div class="row">
+    <div class="card" style="flex:1">
+      <h2>ข่าวที่เข้าสู่สถานะ PANIC</h2>
+      <ul id="panic"></ul>
+    </div>
+
+    <div class="card" style="flex:1">
+      <h2>ข่าวที่ยืนยันว่า “ข้อมูลจริง”</h2>
+      <ul id="true"></ul>
+    </div>
+
+    <div class="card" style="flex:1">
+      <h2>ข่าวที่ยืนยันว่า “ข้อมูลเท็จ”</h2>
+      <ul id="false"></ul>
+    </div>
+  </div>
+
+  <script src="assets/js/api.js"></script>
+  <script src="assets/js/summary.js"></script>
+</body>
+</html>

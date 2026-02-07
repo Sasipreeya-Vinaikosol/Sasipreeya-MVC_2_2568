@@ -1,0 +1,10 @@
+body { font-family: system-ui, sans-serif; margin: 20px; }
+nav a { margin-right: 12px; }
+table { border-collapse: collapse; width: 100%; margin-top: 12px; }
+th, td { border: 1px solid #ddd; padding: 8px; }
+th { text-align: left; }
+.badge { padding: 2px 8px; border-radius: 10px; border: 1px solid #999; }
+.row { display: flex; gap: 16px; flex-wrap: wrap; }
+.card { border: 1px solid #ddd; padding: 12px; border-radius: 10px; min-width: 280px; }
+.error { color: #b00020; }
+.success { color: #006400; }
